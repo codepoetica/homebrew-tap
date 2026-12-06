@@ -6,6 +6,7 @@ Homebrew tap for [PasteManager](https://github.com/codepoetica/PasteManager) —
 
 ```bash
 brew tap codepoetica/tap
+brew trust codepoetica/tap
 brew install --cask pastemanager
 ```
 
